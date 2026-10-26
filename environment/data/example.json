@@ -1,0 +1,15 @@
+{
+  "n": 2,
+  "ops": [
+    {"kind":"gate","name":"h","q":0},
+    {"kind":"gate","name":"cx","c":0,"t":1},
+    {"kind":"expect","id":"bell-zz","pauli":"ZZ"},
+    {"kind":"expect","id":"bell-xx","pauli":"XX"},
+    {"kind":"measure","id":"parity","slot":"p","pauli":"YY","coin":1},
+    {"kind":"fork","from":"root","to":"shadow"},
+    {"kind":"save","branch":"root","tag":"measurement"},
+    {"kind":"reset","branch":"root","id":"reset-0","q":0,"coin":0},
+    {"kind":"expect","branch":"root","id":"after-reset","pauli":"ZI"},
+    {"kind":"inspect","branch":"shadow","id":"shadow-register"}
+  ]
+}

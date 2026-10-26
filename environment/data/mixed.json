@@ -1,0 +1,15 @@
+{
+  "n": 2,
+  "ops": [
+    {"kind":"gate","name":"h","q":0},
+    {"kind":"gate","name":"cx","c":0,"t":1},
+    {"kind":"save","tag":"entangled"},
+    {"kind":"dephase","pauli":"XI"},
+    {"kind":"expect","id":"lost-parity","pauli":"ZZ"},
+    {"kind":"measure","id":"learn-parity","pauli":"ZZ","slot":"readout","coin":1},
+    {"kind":"fork","from":"root","to":"replica"},
+    {"kind":"load","tag":"entangled"},
+    {"kind":"expect","id":"restored-parity","pauli":"ZZ"},
+    {"kind":"inspect","branch":"replica","id":"replica-register"}
+  ]
+}

@@ -1,0 +1,44 @@
+schema_version = "1.4"
+artifacts = ["/app/engine.py"]
+
+[task]
+name = "afterquery/branch-frame-simulator"
+description = "Repair a Clifford-circuit trace runner so entangled Pauli measurements, discarded readouts and adaptive branch checkpoints remain consistent."
+authors = [{ name = "Rollins Kiptoo", email = "contact@wambugufarmkenya.co.ke" }]
+keywords = ["Clifford circuits", "quantum stabilizers", "mixed-state dephasing", "branch checkpoints"]
+
+[metadata]
+author_name = "Rollins Kiptoo"
+author_email = "contact@wambugufarmkenya.co.ke"
+author_organization = "Independent Researcher"
+author_profile = "https://wambugufarmkenya.co.ke"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "Applied quantum information mathematics and exact stabilizer simulation"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["Clifford circuits", "quantum stabilizers", "mixed-state dephasing", "branch checkpoints"]
+expert_time_estimate_hours = 24
+relevant_experience = "Software engineering with formal state-transition modeling; the implementation is specified using exact Pauli algebra and independently verified numerical simulation rather than relying on unstated quantum-physics credentials."
+difficulty_explanation = "The data are deterministic synthetic quantum-circuit traces. A product-state simulator handles substantial calibration workloads but cannot represent joint stabilizer correlations. A pure-state simulator also fails when unread measurements reduce stabilizer rank. A correct extension must preserve exact phases, mixed-state support and classical state through interleaved measurement, feed-forward and immutable branch checkpoints. Low-effort fixes handle a subset while failing combinations."
+solution_explanation = "Track paired symplectic generators and modulo-four Hermitian phases while the state is pure, then use an independent variable-rank stabilizer group after unread Pauli measurements. Apply Clifford conjugation to each active generator, use the row span for exact mixed-state expectations, update rank under selective and non-selective measurements, and checkpoint the complete quantum and classical branch state."
+verification_explanation = "A sealed variable-rank generator-space oracle uses independent Gaussian elimination to determine Pauli expectations and independent pivot elimination for selective and non-selective measurements. A second weighted state-vector oracle independently cross-validates 1,210 small traces, including unread joint measurements. Deterministic private medium and large synthetic traces exercise the full schema; each submitted event is compared structurally and exactly with recomputed ground truth."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

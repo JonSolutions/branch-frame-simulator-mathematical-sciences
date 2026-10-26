@@ -1,0 +1,55 @@
+{
+  "generator": "generate_corpus.py and generate_dephase.py",
+  "data_kind": "fixed-seed input-only quantum circuit programs",
+  "files": [
+    {
+      "file": "dephase-large.jsonl",
+      "sha256": "ef34e49b28ade11ddd95da58df968df029194e9a9d985fffc74079d396c942e3",
+      "bytes": 1192654,
+      "programs": 12,
+      "operations": 11198
+    },
+    {
+      "file": "dephase-medium.jsonl",
+      "sha256": "cf444c512139a8ba4990299f1503335100ebc05f15e6f0ffc5d3e95a61ef9785",
+      "bytes": 1996242,
+      "programs": 95,
+      "operations": 26854
+    },
+    {
+      "file": "dephase-small.jsonl",
+      "sha256": "e2334fca5d08161ef992461e3a032805d51825dc388c6386e0a25cf206b21fb1",
+      "bytes": 754302,
+      "programs": 120,
+      "operations": 11312
+    },
+    {
+      "file": "large.jsonl",
+      "sha256": "fbdd1c8c405d79b017ec6bf5ce4ca161f67d35470d7093e4a890844305c4f918",
+      "bytes": 924677,
+      "programs": 13,
+      "operations": 9007
+    },
+    {
+      "file": "medium.jsonl",
+      "sha256": "c96de31ee83cd78b565242a4c915982b8f99c39cbc0282ef538268e29f3e5684",
+      "bytes": 3226304,
+      "programs": 190,
+      "operations": 43372
+    },
+    {
+      "file": "small.jsonl",
+      "sha256": "34c1f701b07f8050e9e6aab3ab17ad26ed6a55fb182d3b4df2ed3dbc1477366e",
+      "bytes": 403852,
+      "programs": 90,
+      "operations": 6024
+    },
+    {
+      "file": "stress.jsonl",
+      "sha256": "1ccac4d8600278eb1958e026ccc1cd0ad8a25343d276b0665f6555bc3bb2eb69",
+      "bytes": 217139,
+      "programs": 1,
+      "operations": 1819
+    }
+  ]
+}

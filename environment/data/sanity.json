@@ -1,0 +1,1 @@
+{"n":1,"ops":[{"kind":"gate","name":"h","q":0},{"kind":"expect","id":"plus","pauli":"X"},{"kind":"save","tag":"s"},{"kind":"measure","id":"read-X","slot":"b","pauli":"X","coin":1},{"kind":"gate","name":"s","q":0},{"kind":"expect","id":"after-S","pauli":"Y"},{"kind":"load","tag":"s"},{"kind":"expect","id":"restored","pauli":"X"}]}
